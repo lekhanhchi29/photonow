@@ -1,0 +1,67 @@
+.premium-gallery-card {
+    border-radius: 16px;
+    overflow: hidden;
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+.premium-gallery-card:hover {
+    transform: translateY(-8px) scale(1.02);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12);
+    z-index: 10;
+}
+
+.premium-gallery-card img {
+    transition: transform 0.5s ease;
+}
+
+.premium-gallery-card:hover img {
+    transform: scale(1.05);
+}
+
+.gradient-header {
+    background: linear-gradient(135deg, #fdfbfb 0%, #ebedee 100%);
+    border-radius: 20px;
+    padding: 40px 20px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.03);
+    margin-bottom: 40px;
+}
+
+.btn-premium-download {
+    background: linear-gradient(45deg, #1d2b64, #f8cdda);
+    border: none;
+    color: white;
+    font-weight: 700;
+    border-radius: 50px;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    box-shadow: 0 10px 20px rgba(29, 43, 100, 0.3);
+}
+
+.btn-premium-download:hover {
+    background: linear-gradient(45deg, #f8cdda, #1d2b64);
+    transform: translateY(-3px);
+    box-shadow: 0 15px 25px rgba(29, 43, 100, 0.4);
+    color: white;
+}
+
+.alert-premium-success {
+    background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-left: 5px solid #28a745;
+    border-radius: 15px;
+}
+
+.gallery-masonry {
+    column-count: 1;
+    column-gap: 1.5rem;
+}
+@media (min-width: 576px) { .gallery-masonry { column-count: 2; } }
+@media (min-width: 992px) { .gallery-masonry { column-count: 3; } }
+.gallery-item {
+    break-inside: avoid;
+    margin-bottom: 1.5rem;
+}

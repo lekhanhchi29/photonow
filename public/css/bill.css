@@ -1,0 +1,84 @@
+.invoice-wrapper {
+    font-family: monospace;
+    background: #f0f2f5;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px;
+}
+
+#printBillArea {
+    background: #fff;
+    width: 350px;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    color: #000;
+}
+
+.p-center {
+    text-align: center;
+}
+
+.p-title {
+    font-size: 24px;
+    font-weight: 900;
+    margin-bottom: 5px;
+    letter-spacing: 2px;
+}
+
+.p-line {
+    border-bottom: 1px dashed #000;
+    margin: 15px 0;
+}
+
+.p-flex {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 8px;
+}
+
+.p-bold {
+    font-weight: bold;
+}
+
+@media print {
+    body {
+        background: #fff;
+        padding: 0;
+    }
+
+    #printBillArea {
+        box-shadow: none;
+        width: 100%;
+        max-width: 400px;
+        margin: 0 auto;
+    }
+
+    .btn-print {
+        display: none !important;
+    }
+
+    .main-header, .main-footer {
+        display: none !important;
+    }
+}
+
+.btn-print {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    margin-top: 20px;
+    background: #30CFD0;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    text-align: center;
+    font-family: sans-serif;
+}
+
+.btn-print:hover {
+    background: #28a8a9;
+}

@@ -1,0 +1,186 @@
+.main-content {
+    margin-left: 16.666667%;
+    min-height: 100vh;
+}
+
+.top-bar {
+    position: sticky;
+    top: 0;
+    height: var(--header-height);
+    background: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    z-index: 90;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 40px;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.02);
+}
+
+.search-input {
+    padding: 10px 10px 10px 45px;
+    border-radius: 50px;
+    border: 1px solid #e1e7ec;
+    font-size: 0.9rem;
+    width: 350px;
+    background: #fff;
+    transition: 0.3s;
+}
+
+.search-input:focus {
+    outline: none;
+    border-color: var(--accent-blue);
+    box-shadow: 0 0 0 4px rgba(48, 207, 208, 0.05);
+}
+
+.content-body {
+    padding: 30px 40px;
+}
+
+.page-header {
+    margin-bottom: 32px;
+    padding-bottom: 24px;
+    border-bottom: 1px dashed #e1e7ec;
+}
+
+.page-title {
+    font-weight: 700;
+    font-size: 1.75rem;
+    letter-spacing: -0.5px;
+}
+
+/* Stat Cards */
+.stat-card {
+    background: white;
+    border-radius: 24px;
+    padding: 24px;
+    border: none;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.04);
+    transition: transform 0.3s ease;
+}
+
+.stat-card:hover {
+    transform: translateY(-5px);
+}
+
+.stat-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    margin-bottom: 16px;
+}
+
+/* Table Card */
+.data-card {
+    background: white;
+    border-radius: 20px;
+    border: none;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.04);
+    overflow: hidden;
+}
+
+.table thead th {
+    background-color: #fcfcfd;
+    padding: 20px 24px;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-weight: 600;
+    color: #8c98a4;
+    border-bottom: 1px solid #f1f4f8;
+}
+
+.table tbody td {
+    padding: 20px 24px;
+    border-bottom: 1px solid #f1f4f8;
+    vertical-align: middle;
+}
+
+.status-pill {
+    padding: 6px 16px;
+    border-radius: 50px;
+    font-weight: 700;
+    font-size: 0.75rem;
+}
+
+.order-link {
+    color: var(--accent-blue);
+    text-decoration: none;
+    font-weight: 700;
+    transition: 0.2s;
+}
+
+.order-link:hover {
+    color: #330867;
+}
+
+/* --- SỬA PHẦN PHÂN TRANG (PAGINATION) TRÒN HOÀN HẢO --- */
+.pagination {
+    display: flex;
+    gap: 8px;
+}
+
+.pagination .page-item {
+    display: flex;
+}
+
+.pagination .page-link {
+    width: 38px;
+    /* Chiều rộng cố định */
+    height: 38px;
+    /* Chiều cao cố định bằng chiều rộng */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50% !important;
+    /* Bo tròn tuyệt đối */
+    padding: 0;
+    /* Xóa padding để không làm méo hình tròn */
+    margin: 0;
+    font-weight: 600;
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    background-color: #f8f9fa;
+    border: 1px solid #e1e7ec;
+    transition: all 0.3s ease;
+}
+
+.pagination .page-item.active .page-link {
+    background: var(--primary-gradient) !important;
+    color: white !important;
+    border-color: transparent !important;
+    box-shadow: 0 4px 10px rgba(48, 207, 208, 0.3);
+}
+
+.pagination .page-link:hover:not(.active) {
+    background-color: #fff;
+    color: var(--accent-blue);
+    border-color: var(--accent-blue);
+}
+
+.pagination .page-item.disabled .page-link {
+    background-color: transparent;
+    color: #ccc;
+    border-color: #eee;
+    opacity: 0.6;
+}
+
+@media (max-width: 768px) {
+    .sidebar {
+        display: none;
+    }
+
+    .main-content {
+        margin-left: 0;
+    }
+
+    .top-bar {
+        padding: 0 20px;
+    }
+}

@@ -1,0 +1,369 @@
+:root {
+    --glass-bg: rgba(255, 255, 255, 0.1);
+    --glass-border: rgba(255, 255, 255, 0.2);
+    --photo-blue-gradient: linear-gradient(90deg, #330867 0%, #30CFD0 100%);
+}
+
+body,
+html {
+    height: 100%;
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+}
+
+/* Hình nền toàn màn hình */
+.login-bg {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2)),
+        url('https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1920&q=80');
+    background-size: cover;
+    background-position: center;
+    height: 100%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: fixed;
+}
+
+/* Thẻ Glassmorphism */
+.glass-card {
+    background: var(--glass-bg);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    border: 1px solid var(--glass-border);
+    border-radius: 30px;
+    padding: 40px;
+    width: 100%;
+    max-width: 420px;
+    color: white;
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+}
+
+.brand-logo {
+    margin-bottom: 0px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.logo-img {
+    max-width: 100px;
+    height: auto;
+    filter: drop-shadow(0 0 12px rgba(255, 255, 255, 0.2));
+}
+
+.login-title {
+    font-size: 30px;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.login-subtitle {
+    font-size: 14px;
+    opacity: 0.8;
+    margin-bottom: 25px;
+}
+
+/* Input Styles */
+.input-group-custom {
+    position: relative;
+    margin-bottom: 20px;
+}
+
+.input-group-custom i {
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: rgba(255, 255, 255, 0.6);
+}
+
+.form-control-custom {
+    background: transparent !important;
+    border: 1px solid var(--glass-border) !important;
+    border-radius: 50px !important;
+    padding: 12px 25px !important;
+    color: white !important;
+    font-size: 14px;
+    width: 100%;
+}
+
+.form-control-custom::placeholder {
+    color: rgba(255, 255, 255, 0.5);
+}
+
+.form-control-custom:focus {
+    box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.2);
+    border-color: white !important;
+}
+
+/* Checkbox */
+.form-check-input {
+    background-color: transparent;
+    border-color: var(--glass-border);
+    cursor: pointer;
+}
+
+.form-check-input:checked {
+    background-color: #30CFD0;
+    border-color: #30CFD0;
+}
+
+.form-check-label {
+    font-size: 13px;
+    cursor: pointer;
+}
+
+/* Login Button */
+.btn-login-poto {
+    background: var(--photo-blue-gradient);
+    border: none;
+    border-radius: 50px;
+    padding: 12px;
+    width: 100%;
+    font-weight: 700;
+    color: white;
+    margin-top: 20px;
+    transition: 0.3s;
+}
+
+.btn-login-poto:hover {
+    transform: translateY(-2px);
+    opacity: 0.9;
+}
+
+.btn-google {
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid var(--glass-border);
+    border-radius: 50px;
+    padding: 10px;
+    width: 100%;
+    color: white;
+    font-size: 14px;
+    margin-top: 15px;
+    transition: 0.3s;
+}
+
+.btn-google:hover {
+    background: rgba(255, 255, 255, 0.2);
+    color: white;
+}
+
+.signup-text {
+    font-size: 13px;
+    margin-top: 25px;
+    text-align: center;
+}
+
+.signup-text a {
+    color: white;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.signup-text a:hover {
+    text-decoration: underline;
+}
+
+.forgot-link {
+    font-size: 12px;
+    color: rgba(255, 255, 255, 0.6);
+    text-decoration: none;
+}
+
+.forgot-link:hover {
+    color: white;
+}
+
+.footer-credit {
+    font-size: 11px;
+    opacity: 0.6;
+    text-align: center;
+    margin-top: 30px;
+}
+
+:root {
+    --glass-bg: rgba(255, 255, 255, 0.1);
+    --glass-border: rgba(255, 255, 255, 0.2);
+    --photo-blue-gradient: linear-gradient(90deg, #330867 0%, #30CFD0 100%);
+}
+
+body,
+html {
+    height: 100%;
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+}
+
+/* Hình nền toàn màn hình */
+.login-bg {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2)),
+        url('https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1920&q=80');
+    background-size: cover;
+    background-position: center;
+    height: 100%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: fixed;
+}
+
+/* Thẻ Glassmorphism */
+.glass-card {
+    background: var(--glass-bg);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    border: 1px solid var(--glass-border);
+    border-radius: 30px;
+    padding: 40px;
+    width: 100%;
+    max-width: 420px;
+    color: white;
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+}
+
+.brand-logo {
+    margin-bottom: 0px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.logo-img {
+    max-width: 100px;
+    height: auto;
+    filter: drop-shadow(0 0 12px rgba(255, 255, 255, 0.2));
+}
+
+.login-title {
+    font-size: 30px;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.login-subtitle {
+    font-size: 14px;
+    opacity: 0.8;
+    margin-bottom: 25px;
+}
+
+/* Input Styles */
+.input-group-custom {
+    position: relative;
+    margin-bottom: 20px;
+}
+
+.input-group-custom i {
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: rgba(255, 255, 255, 0.6);
+}
+
+.form-control-custom {
+    background: transparent !important;
+    border: 1px solid var(--glass-border) !important;
+    border-radius: 50px !important;
+    padding: 12px 25px !important;
+    color: white !important;
+    font-size: 14px;
+    width: 100%;
+}
+
+.form-control-custom::placeholder {
+    color: rgba(255, 255, 255, 0.5);
+}
+
+.form-control-custom:focus {
+    box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.2);
+    border-color: white !important;
+}
+
+/* Checkbox */
+.form-check-input {
+    background-color: transparent;
+    border-color: var(--glass-border);
+    cursor: pointer;
+}
+
+.form-check-input:checked {
+    background-color: #30CFD0;
+    border-color: #30CFD0;
+}
+
+.form-check-label {
+    font-size: 13px;
+    cursor: pointer;
+}
+
+/* Login Button */
+.btn-login-poto {
+    background: var(--photo-blue-gradient);
+    border: none;
+    border-radius: 50px;
+    padding: 12px;
+    width: 100%;
+    font-weight: 700;
+    color: white;
+    margin-top: 20px;
+    transition: 0.3s;
+}
+
+.btn-login-poto:hover {
+    transform: translateY(-2px);
+    opacity: 0.9;
+}
+
+.btn-google {
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid var(--glass-border);
+    border-radius: 50px;
+    padding: 10px;
+    width: 100%;
+    color: white;
+    font-size: 14px;
+    margin-top: 15px;
+    transition: 0.3s;
+}
+
+.btn-google:hover {
+    background: rgba(255, 255, 255, 0.2);
+    color: white;
+}
+
+.signup-text {
+    font-size: 13px;
+    margin-top: 25px;
+    text-align: center;
+}
+
+.signup-text a {
+    color: white;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.signup-text a:hover {
+    text-decoration: underline;
+}
+
+.forgot-link {
+    font-size: 12px;
+    color: rgba(255, 255, 255, 0.6);
+    text-decoration: none;
+}
+
+.forgot-link:hover {
+    color: white;
+}
+
+.footer-credit {
+    font-size: 11px;
+    opacity: 0.6;
+    text-align: center;
+    margin-top: 30px;
+}

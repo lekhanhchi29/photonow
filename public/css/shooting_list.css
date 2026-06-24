@@ -1,0 +1,479 @@
+:root {
+    --primary-gradient: linear-gradient(135deg, #330867 0%, #30CFD0 100%);
+    --bg-color: #ffffff;
+    --light-bg: #f9f9f9;
+    --text-main: #333;
+    --text-gray: #777;
+    --border-color: #eee;
+    --alert-bg: #ffe4e6;
+    --alert-text: #d32f2f;
+}
+
+/*
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-main);
+}
+
+
+
+
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+*/
+/* Alert Banner */
+.alert-banner {
+    background-color: var(--alert-bg);
+    color: var(--alert-text);
+    padding: 12px 20px;
+    border-radius: 8px;
+    margin: 20px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 14px;
+}
+
+.alert-content i {
+    margin-right: 10px;
+}
+
+.close-alert {
+    background: none;
+    border: none;
+    color: var(--alert-text);
+    cursor: pointer;
+    font-size: 18px;
+}
+
+/* Page Header */
+.page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.page-header h1 {
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.btn-sort {
+    background: none;
+    border: none;
+    color: var(--primary-gradient);
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* Layout */
+.main-layout {
+    display: grid;
+    grid-template-columns: 280px 1fr;
+    gap: 40px;
+}
+
+.content-section {
+    min-height: 1000px;
+    display: flex;
+    flex-direction: column;
+}
+
+.job-list {
+    flex-grow: 1;
+}
+
+/* Sidebar Filter */
+.sidebar-filter .filter-title {
+    color: var(--primary-gradient);
+    margin-bottom: 20px;
+    font-size: 18px;
+}
+
+.filter-group {
+    margin-bottom: 25px;
+}
+
+.filter-group label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+
+.checkbox-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+.checkbox-grid label {
+    font-weight: normal;
+    font-size: 13px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.filter-select,
+.input-range input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    background-color: #f3f4f6;
+}
+
+
+
+.input-range {
+    display: flex;
+    gap: 10px;
+}
+
+.filter-actions {
+    display: flex;
+    gap: 10px;
+}
+
+.btn-reset,
+.btn-apply {
+    flex: 1;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid var(--border-color);
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.btn-apply {
+    background: var(--primary-gradient);
+    color: white;
+    border: none;
+}
+
+/* Content & Tabs */
+.job-tabs {
+    display: flex;
+    gap: 40px;
+    border-bottom: 2px solid #f0f0f0;
+    margin-bottom: 30px;
+}
+
+.tab-btn {
+    padding: 10px 0;
+    border: none;
+    background: none;
+    font-size: 16px;
+    font-weight: bold;
+    color: var(--text-gray);
+    cursor: pointer;
+    position: relative;
+}
+
+.tab-btn.active {
+    color: var(--primary-gradient);
+}
+
+.tab-btn.active::after {
+    content: '';
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background: var(--primary-gradient);
+}
+
+/* Job Card */
+.job-card {
+    display: flex;
+    justify-content: space-between;
+    padding: var(--card-padding, 20px);
+    border-bottom: 1px solid #eee;
+    margin-bottom: 20px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    cursor: pointer;
+    border-radius: 20px;
+}
+
+.job-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.job-name {
+    font-size: 20px;
+    text-transform: lowercase;
+    margin-bottom: 8px;
+}
+
+.job-author {
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 15px;
+}
+
+.job-details {
+    list-style: none;
+    font-size: 14px;
+    color: #444;
+    margin-bottom: 15px;
+}
+
+.job-details li {
+    margin-bottom: 5px;
+}
+
+.tag {
+    background-color: #fff3e0;
+    color: var(--primary-gradient);
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.job-price {
+    margin-top: 15px;
+    font-weight: bold;
+    color: var(--primary-gradient);
+    font-size: 18px;
+}
+
+.btn-propose {
+    margin-top: 15px;
+    background: var(--primary-gradient);
+    color: white;
+    border: none;
+    padding: 8px 20px;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+
+
+.status-badge {
+    background: var(--primary-gradient);
+    color: white;
+    padding: 4px 10px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.deadline,
+.proposal-count {
+    font-size: 13px;
+    margin-top: 10px;
+    color: #666;
+}
+
+/* --- PHẦN CHUYỂN TRANG (PAGINATION) --- */
+.pagination-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    /* Tăng khoảng cách giữa các nút lên một chút cho thoáng giống ảnh */
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid #eee;
+}
+
+.page-number,
+.page-nav {
+    width: 40px;
+    /* Tăng lên 40px để bấm dễ hơn và giống tỷ lệ ảnh mẫu */
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: none;
+    border-radius: 50px;
+    /* SỬA TỪ 50% THÀNH 14px: Tạo hình vuông bo tròn góc mềm mại */
+    background-color: #f0f4f8;
+    /* SỬA: Màu nền xám xanh nhạt, trong trẻo giống mẫu */
+    color: #1a2530;
+    /* SỬA: Màu chữ đậm và sắc nét hơn */
+    font-weight: 600;
+    /* Chữ đậm vừa phải */
+    cursor: pointer;
+    transition: all 0.2s ease;
+    font-size: 16px;
+}
+
+/* Trang đang hoạt động (Màu cam phẳng chuẩn theo ảnh) */
+.page-number.active {
+    background: var(--primary-gradient);
+    /* SỬA: Bỏ gradient, dùng màu cam trơn phẳng */
+    color: white;
+}
+
+/* Hiệu ứng khi di chuột qua */
+.page-number:hover:not(.active),
+.page-nav:hover:not(:disabled) {
+    background-color: #e2e8f0;
+    /* SỬA: Màu nền khi hover mượt và hợp tông hơn */
+}
+
+/* Trạng thái nút điều hướng bị vô hiệu hóa (ví dụ nút < ở trang 1) */
+.page-nav:disabled {
+    color: #b0bec5;
+    cursor: not-allowed;
+    background-color: #f8fafc;
+    opacity: 0.6;
+}
+
+/* Định dạng dấu ba chấm ở giữa */
+.page-dots {
+    color: #1a2530;
+    font-weight: bold;
+    font-size: 16px;
+    margin: 0 4px;
+    letter-spacing: 1px;
+    border: none !important;
+    background: none !important;
+}
+
+.btn-details {
+    margin-top: 15px;
+    background: #eee;
+    color: #333;
+    border: none;
+    padding: 8px 20px;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* Container tổng: Xếp các hàng theo dọc từ trên xuống */
+.chakra-form-control {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    /* Khoảng cách giữa các lựa chọn thoáng hơn chút */
+    border-width: 1px;
+    border-color: #ccc;
+    padding: 10px;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+.filter-section {
+    margin-bottom: 25px;
+}
+
+.filter-section label {
+    font-weight: bold;
+    margin-bottom: 10px;
+    display: block;
+    font-size: 14px;
+}
+
+/* CSS cho các trạng thái buổi chụp */
+.status-waiting-confirm {
+    background-color: #f0ad4e !important;
+}
+
+.status-waiting-deposit {
+    background-color: #17a2b8 !important;
+}
+
+.status-confirm {
+    background-color: #28a745 !important;
+}
+
+.status-in-progress {
+    background-color: #007bff !important;
+}
+
+.status-waiting-photo {
+    background-color: #6f42c1 !important;
+}
+
+.status-completed {
+    background-color: #28a745 !important;
+}
+
+.status-canceled {
+    background-color: #dc3545 !important;
+}
+
+/* Nút đã bị vô hiệu hóa */
+.btn-propose-disabled {
+    background: #ccc !important;
+    cursor: not-allowed;
+    display: inline-block;
+    margin-top: 10px;
+}
+
+/* Modal Styling */
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.7);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+    padding: 20px;
+    backdrop-filter: blur(5px);
+}
+
+.modal-overlay.active {
+    display: flex;
+}
+
+.modal-content {
+    background: white;
+    width: 100%;
+    max-width: 850px;
+    max-height: 90vh;
+    border-radius: 24px;
+    position: relative;
+    overflow-y: auto;
+    animation: modalIn 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@keyframes modalIn {
+    from {
+        transform: translateY(30px);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+.close-modal {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    width: 30px;
+    height: 30px;
+    background: white;
+    border-radius: 50%;
+    border: none;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    cursor: pointer;
+    z-index: 10;
+}
